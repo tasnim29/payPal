@@ -57,3 +57,9 @@ addMoneyButton.addEventListener("click", function (event) {
 
   alert("Money Added Successfully 💰");
 });
+
+// logout button
+document.querySelector(".logout-btn").addEventListener("click", function () {
+  localStorage.removeItem("current-user");
+  window.location.href = "./index.html";
+});

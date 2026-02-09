@@ -94,6 +94,7 @@ h1 {
   border-radius: 16px;
   border: 2px solid #ff6b35;
   background-color: #f5f7fa;
+  color: #e85c28;
   cursor: pointer;
   font-weight: 500;
   font-size: 16px;
@@ -264,7 +265,7 @@ select:focus {
 button {
   margin-top: 10px;
   padding: 12px;
-  background: #ff6b35;
+  background-color: #ff6b35;
   color: #fff;
   border: none;
   border-radius: 8px;
