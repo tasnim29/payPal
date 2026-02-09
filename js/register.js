@@ -33,4 +33,5 @@ const registerButton = document
     users.push(newUser);
     localStorage.setItem("users", JSON.stringify(users));
     alert("Registration successful!😎");
+    window.location.href = "/index.html";
   });
