@@ -7,11 +7,11 @@ if (!currentUser) {
   console.log("Logged in", currentUser.email);
 }
 
-const mainUpContent = document.querySelector(".main-up-content >div");
+const mainUpContent = document.querySelector(".main-up-content >div>div");
 const p = document.createElement("p");
 p.style.color = "white";
 
-p.innerText = `${currentUser.email}`;
+p.innerText = `Logged in as: ${currentUser.email}`;
 
 mainUpContent.append(p);
 
