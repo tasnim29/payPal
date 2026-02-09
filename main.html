@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Main Page</title>
+    <link rel="stylesheet" href="styles/style.css" />
+    <!-- Font Awesome CDN -->
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="main-container">
+      <!-- upper -->
+      <div class="main-up-container">
+        <div class="main-up-content">
+          <div style="display: flex; align-items: center; gap: 5px">
+            <!-- <img class="logo-image" src="/assets/appLogo.png" alt="" /> -->
+            <p style="color: white; font-size: 24px">Main Balance:</p>
+            <p class="main-balance">0</p>
+            <span style="color: white">Tk.</span>
+          </div>
+          <div class="logout-btn-area">
+            <button class="logout-btn">LOGOUT</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- lower -->
+
+      <div class="box-container">
+        <div id="add-money-box" class="box-border active">
+          <i class="fa-solid fa-wallet"></i> Add Money
+        </div>
+
+        <div id="cash-out-box" class="box-border">
+          <i class="fa-solid fa-paper-plane"></i> Cash Out
+        </div>
+
+        <div class="box-border">
+          <i class="fa-solid fa-mobile-screen"></i> Mobile Recharge
+        </div>
+
+        <div class="box-border">
+          <i class="fa-solid fa-building-columns"></i> Bank Transfer
+        </div>
+
+        <div class="box-border">
+          <i class="fa-solid fa-file-invoice-dollar"></i> Pay Bill
+        </div>
+
+        <div class="box-border">
+          <i class="fa-solid fa-store"></i> Merchant Pay
+        </div>
+      </div>
+
+      <!-- add money form -->
+      <div class="add-money-form">
+        <h2>Add Money</h2>
+        <form action="">
+          <!-- choose bank -->
+          <div>
+            <label for="bank">Select Bank</label> <br />
+            <select name="" id="bank">
+              <option value="bank-asia">Bank Asia</option>
+              <option value="dbbl">DBBL</option>
+              <option value="brac">BRAC</option>
+              <option value="dhaka-bank">Dhaka Bank</option>
+            </select>
+          </div>
+
+          <!-- email -->
+          <div>
+            <label class="label" for="email">Email</label> <br />
+            <input
+              placeholder="Enter your email"
+              type="email"
+              name=""
+              id="email"
+              required
+            />
+          </div>
+
+          <!-- 4-digit pin -->
+          <div>
+            <label class="label" for="number">4-digit Pin</label> <br />
+            <input
+              placeholder="Enter your pin"
+              type="password"
+              name=""
+              id="pin"
+              required
+              maxlength="4"
+            />
+          </div>
+
+          <!-- amount -->
+          <div>
+            <label class="label" for="amount">Amount</label> <br />
+            <input
+              placeholder="Enter your amount"
+              type="number"
+              name=""
+              id="amount"
+              required
+            />
+          </div>
+          <button type="submit" id="add-money-btn">Add Money</button>
+        </form>
+      </div>
+
+      <!-- cash out form -->
+      <div class="cash-out-form">
+        <h2>Cash Out</h2>
+        <form action="">
+          <!-- email -->
+          <div>
+            <label class="label" for="email">Email</label> <br />
+            <input
+              placeholder="Enter your email"
+              type="email"
+              name=""
+              id="cashout-email"
+              required
+            />
+          </div>
+
+          <!-- 4-digit pin -->
+          <div>
+            <label class="label" for="number">4-digit Pin</label> <br />
+            <input
+              placeholder="Enter your pin"
+              type="password"
+              name=""
+              id="cashout-pin"
+              required
+              maxlength="4"
+            />
+          </div>
+
+          <!-- amount -->
+          <div>
+            <label class="label" for="amount">Amount</label> <br />
+            <input
+              placeholder="Enter your amount"
+              type="number"
+              name=""
+              id="cashout-amount"
+              required
+            />
+          </div>
+          <button type="submit" id="cashOut-btn">Cash Out</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/cashout.js"></script>
+    <script src="/js/toggle.js"></script>
+  </body>
+</html>

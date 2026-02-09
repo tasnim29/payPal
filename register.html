@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PayPal</title>
+    <link rel="stylesheet" href="/styles/style.css" />
+  </head>
+  <body>
+    <section class="container">
+      <h1>Welcome to <span style="color: #ff6b35">PayPal</span></h1>
+      <!-- logo -->
+      <div class="logo-content">
+        <img class="logo-image" src="/assets/appLogo.png" alt="" />
+        <p>
+          Simplify your
+          <span style="color: #ff6b35">money transfer</span>
+        </p>
+      </div>
+
+      <!-- login form -->
+
+      <form class="form-content">
+        <h2>Please Register</h2>
+        <div class="form">
+          <!-- email -->
+          <div>
+            <label class="label" for="email">Email</label> <br />
+            <input
+              placeholder="Enter your email"
+              type="email"
+              name=""
+              id="email"
+              required
+            />
+          </div>
+
+          <!-- number -->
+          <div>
+            <label class="label" for="number">Number</label> <br />
+            <input
+              placeholder="Enter your number"
+              type="number"
+              name=""
+              id="number"
+              required
+            />
+          </div>
+
+          <!-- 4-digit pin -->
+          <div>
+            <label class="label" for="pin">4-digit Pin</label> <br />
+            <input
+              placeholder="Enter your pin"
+              type="password"
+              name=""
+              id="pin"
+              required
+              maxlength="4"
+            />
+            <p id="forgot-pin">Forgot password?</p>
+          </div>
+
+          <button id="register-btn">REGISTER</button>
+          <p>
+            Already have an account?
+            <span id="login-btn-register-page">Login Here</span>
+          </p>
+        </div>
+      </form>
+    </section>
+
+    <script src="/js/register.js"></script>
+  </body>
+</html>
